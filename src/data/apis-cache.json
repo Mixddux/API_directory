@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2522,
+    "totalAPIs": 2561,
     "totalCategories": 51,
-    "lastUpdated": "2026-11-29T11:41:59.326Z"
+    "lastUpdated": "2026-11-30T13:13:06.955Z"
   },
   "categories": [
     {
@@ -622,6 +622,15 @@
           "slug": "art-design-art-institute-of-chicago"
         },
         {
+          "name": "ColorID",
+          "link": "https://colorid.org/api/",
+          "description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-colorid"
+        },
+        {
           "name": "Colormind",
           "link": "http://colormind.io/api-access/",
           "description": "Color scheme generator",
@@ -656,6 +665,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "art-design-dribbble"
+        },
+        {
+          "name": "Drint",
+          "link": "https://drint.io/developers",
+          "description": "3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-drint"
         },
         {
           "name": "DummyImage",
@@ -1012,6 +1030,15 @@
           "slug": "blockchain-blockscout"
         },
         {
+          "name": "Carbium",
+          "link": "https://carbium.sh/docs",
+          "description": "Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-carbium"
+        },
+        {
           "name": "Chainlink",
           "link": "https://chain.link/developer-resources",
           "description": "Build hybrid smart contracts with Chainlink",
@@ -1342,6 +1369,15 @@
           "slug": "books-open-library"
         },
         {
+          "name": "OpenQuran",
+          "link": "https://openquran.app/en/developers",
+          "description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "books-openquran"
+        },
+        {
           "name": "Penguin Publishing",
           "link": "http://www.penguinrandomhouse.biz/webservices/rest/",
           "description": "Books, book covers and related data",
@@ -1472,6 +1508,15 @@
           "https": true,
           "cors": "yes",
           "slug": "business-apache-superset"
+        },
+        {
+          "name": "Belfirm",
+          "link": "https://belfirm.be/en/docs/",
+          "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-belfirm"
         },
         {
           "name": "CEA Digital",
@@ -1607,6 +1652,15 @@
           "https": true,
           "cors": "no",
           "slug": "business-gstinapi"
+        },
+        {
+          "name": "Hailtrades",
+          "link": "https://hailtrades.com/for-agents",
+          "description": "Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-hailtrades"
         },
         {
           "name": "Instatus",
@@ -2903,11 +2957,11 @@
         },
         {
           "name": "CoinStats",
-          "link": "https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest",
-          "description": "Crypto Tracker",
-          "auth": "No",
+          "link": "https://coinstats.app/api-docs",
+          "description": "Crypto prices, market data, wallet balances and news",
+          "auth": "apiKey",
           "https": true,
-          "cors": "unknown",
+          "cors": "yes",
           "slug": "cryptocurrency-coinstats"
         },
         {
@@ -3884,6 +3938,15 @@
           "https": true,
           "cors": "yes",
           "slug": "data-validation-attestwire"
+        },
+        {
+          "name": "CheckVAT",
+          "link": "https://checkvatnumber.co.uk/vat-api",
+          "description": "UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "data-validation-checkvat"
         },
         {
           "name": "EU VAT Format Check",
@@ -5674,6 +5737,15 @@
           "slug": "development-qrdx"
         },
         {
+          "name": "QRlanza",
+          "link": "https://qrlanza.com/free-qr-code-api",
+          "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-qrlanza"
+        },
+        {
           "name": "QRX",
           "link": "https://qrx.codes/developers",
           "description": "Artistic, branded QR codes from a text prompt and a link, checked to scan",
@@ -6257,6 +6329,15 @@
           "https": true,
           "cors": "yes",
           "slug": "development-unique-domains"
+        },
+        {
+          "name": "UrlChart",
+          "link": "https://urlchart.com",
+          "description": "Chart images from a URL, compatible with Google Image Charts; free tier without a key",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "development-urlchart"
         },
         {
           "name": "URLpipe",
@@ -7144,6 +7225,15 @@
           "slug": "documents-productivity-vector-express-v2-0"
         },
         {
+          "name": "VendID MRZ",
+          "link": "https://vend-id.com/sdk/docs",
+          "description": "Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-vendid-mrz"
+        },
+        {
           "name": "WakaTime",
           "link": "https://wakatime.com/developers",
           "description": "Automated time tracking leaderboards for programmers",
@@ -7483,6 +7573,15 @@
           "slug": "email-mailtrap"
         },
         {
+          "name": "MyTempMail",
+          "link": "https://mytempmail.cc/developers/",
+          "description": "Disposable receive-only inboxes for testing signup and verification emails",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "email-mytempmail"
+        },
+        {
           "name": "Nitrosend",
           "link": "https://docs.nitrosend.com/api",
           "description": "Send marketing and transactional email; manage contacts, segments and flows",
@@ -7508,6 +7607,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "email-rankfabrik-verify"
+        },
+        {
+          "name": "Sendfinery",
+          "link": "https://sendfinery.com/docs",
+          "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-sendfinery"
         },
         {
           "name": "Sendgrid",
@@ -7625,6 +7733,15 @@
           "https": true,
           "cors": "no",
           "slug": "email-xeramail-temp-mail"
+        },
+        {
+          "name": "ZeroBounce",
+          "link": "https://www.zerobounce.net/docs/",
+          "description": "Validate and score email addresses, find business emails and check recent inbox activity",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-zerobounce"
         }
       ]
     },
@@ -8542,6 +8659,15 @@
           "slug": "finance-farmdash"
         },
         {
+          "name": "Fear Gauge by Trifecta Signals",
+          "link": "https://github.com/trifectasignals/fear-gauge-feed",
+          "description": "Daily close-based stock market sentiment gauge (0-100) as free JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-fear-gauge-by-trifecta-signals"
+        },
+        {
           "name": "Fed Treasury",
           "link": "https://fiscaldata.treasury.gov/api-documentation/",
           "description": "U.S. Department of the Treasury Data",
@@ -8929,6 +9055,15 @@
           "slug": "finance-nubra"
         },
         {
+          "name": "Numbers, Singapore",
+          "link": "https://numbers.sg/developers/",
+          "description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-numbers-singapore"
+        },
+        {
           "name": "OpenFIGI",
           "link": "https://www.openfigi.com/api",
           "description": "Equity, index, futures, options symbology from Bloomberg LP",
@@ -9136,6 +9271,15 @@
           "slug": "finance-sanctions-screening"
         },
         {
+          "name": "T21",
+          "link": "https://t21.one/en/developers/",
+          "description": "Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "finance-t21"
+        },
+        {
           "name": "Tax Data",
           "link": "https://apilayer.com/marketplace/tax_data-api",
           "description": "Instant VAT number and tax validation across the globe",
@@ -9197,6 +9341,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-tradoshi"
+        },
+        {
+          "name": "Trifecta Oscillator",
+          "link": "https://github.com/trifectasignals/oscillator-feed",
+          "description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-trifecta-oscillator"
         },
         {
           "name": "Twelve Data",
@@ -9305,6 +9458,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-yahoo-finance"
+        },
+        {
+          "name": "YieldTerminal Pro",
+          "link": "https://yieldterminalpro.com/developers",
+          "description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-yieldterminal-pro"
         },
         {
           "name": "YNAB",
@@ -9464,6 +9626,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "food-drink-fruityvice"
+        },
+        {
+          "name": "HealthyFastFood",
+          "link": "https://healthyfastfood.org/developers",
+          "description": "Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-healthyfastfood"
         },
         {
           "name": "IndiaRestros",
@@ -9839,6 +10010,15 @@
           "https": true,
           "cors": "yes",
           "slug": "games-comics-cross-universe"
+        },
+        {
+          "name": "Cubeyay",
+          "link": "https://cubeyay.com/cube-solver-api/",
+          "description": "Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-cubeyay"
         },
         {
           "name": "Deck of Cards",
@@ -10624,6 +10804,15 @@
           "slug": "games-comics-tetr-io"
         },
         {
+          "name": "The Board Game Database",
+          "link": "https://docs.theboardgamedb.com/",
+          "description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-the-board-game-database"
+        },
+        {
           "name": "TickerMint",
           "link": "https://tickermint.cards/developers",
           "description": "Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam",
@@ -11269,6 +11458,15 @@
           "slug": "geocoding-ipapi-co"
         },
         {
+          "name": "IPDatum",
+          "link": "https://www.ipdatum.com/docs",
+          "description": "IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-ipdatum"
+        },
+        {
           "name": "IPGEO",
           "link": "https://api.techniknews.net/ipgeo/",
           "description": "Unlimited free IP Address API with useful information",
@@ -11557,6 +11755,15 @@
           "slug": "geocoding-parcelgps"
         },
         {
+          "name": "ParseAddr",
+          "link": "https://parseaddr.com/docs",
+          "description": "Split free-text postal addresses into structured fields",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-parseaddr"
+        },
+        {
           "name": "Pinball Map",
           "link": "https://pinballmap.com/api/v1/docs",
           "description": "A crowdsourced map of public pinball machines",
@@ -11591,6 +11798,15 @@
           "https": true,
           "cors": "yes",
           "slug": "geocoding-postalcodecheck"
+        },
+        {
+          "name": "PostalCR",
+          "link": "https://postalcr.dev/en/api/",
+          "description": "Costa Rica postal codes for every province, canton and district, plus towns and beaches",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-postalcr"
         },
         {
           "name": "Postali",
@@ -14173,6 +14389,15 @@
           "slug": "machine-learning-clarifai"
         },
         {
+          "name": "ClipCloud",
+          "link": "https://clipcloud.cliplabs.top/docs/",
+          "description": "Text-to-image generation in 35 styles, prompts in any language, 25 free images a day",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-clipcloud"
+        },
+        {
           "name": "Cohere",
           "link": "https://docs.cohere.com/reference/about",
           "description": "NLP API for text generation, embeddings, classification and summarization with a free trial tier",
@@ -14477,6 +14702,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-not-human-search"
+        },
+        {
+          "name": "nRouter",
+          "link": "https://nrouter.ai/docs",
+          "description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "machine-learning-nrouter"
         },
         {
           "name": "onomeo",
@@ -14791,6 +15025,15 @@
           "slug": "music-genrenator"
         },
         {
+          "name": "Hearthis",
+          "link": "https://hearthis.at/api/",
+          "description": "Music and DJ mixes: tracks, profiles, sets, groups, genres and search",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "music-hearthis"
+        },
+        {
           "name": "iTunes Search",
           "link": "https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/",
           "description": "Software products",
@@ -14924,6 +15167,15 @@
           "https": true,
           "cors": "no",
           "slug": "music-phishin"
+        },
+        {
+          "name": "PlayScan",
+          "link": "https://developer.playscan.app/docs",
+          "description": "Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "music-playscan"
         },
         {
           "name": "Radio Browser",
@@ -15568,6 +15820,15 @@
           "slug": "open-data-eosl"
         },
         {
+          "name": "Errata Air Alerts",
+          "link": "https://api.errata.page/docs/",
+          "description": "Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-errata-air-alerts"
+        },
+        {
           "name": "Everyversion",
           "link": "https://everyversion.net/api/",
           "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
@@ -15593,6 +15854,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "open-data-genesis"
+        },
+        {
+          "name": "GPU Price Index",
+          "link": "https://bestneoclouds.com/gpu-price-index/",
+          "description": "On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-gpu-price-index"
         },
         {
           "name": "hexplace",
@@ -15665,6 +15935,15 @@
           "https": true,
           "cors": "no",
           "slug": "open-data-kite"
+        },
+        {
+          "name": "Korea Real Estate",
+          "link": "https://api.koreapropertydata.com/docs",
+          "description": "South Korean property sale and lease records from the government (MOLIT), in English",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-korea-real-estate"
         },
         {
           "name": "Kvartiry-Phuket",
@@ -17617,6 +17896,15 @@
           "slug": "science-math-spacex"
         },
         {
+          "name": "Starport",
+          "link": "https://starport.im/data/api",
+          "description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "science-math-starport"
+        },
+        {
           "name": "Sunrise and Sunset",
           "link": "https://sunrise-sunset.org/api",
           "description": "Sunset and sunrise times for a given latitude and longitude",
@@ -17900,6 +18188,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "security-emailrep"
+        },
+        {
+          "name": "EPSS",
+          "link": "https://api.first.org/epss/",
+          "description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-epss"
         },
         {
           "name": "Escape",
@@ -18403,6 +18700,15 @@
           "slug": "shopping-cartscout"
         },
         {
+          "name": "CompsAPI",
+          "link": "https://compsapi.com/docs",
+          "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-compsapi"
+        },
+        {
           "name": "DeepScout",
           "link": "https://docs.deepscout.ai",
           "description": "Scrape product data from any e-shop and match the same products across shops, without EAN",
@@ -18823,6 +19129,15 @@
           "slug": "social-doge-meme"
         },
         {
+          "name": "EGC Tracker",
+          "link": "https://egctracker.com/docs",
+          "description": "Winning posts, hooks and team playbooks from tech company founders and employees on X",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "social-egc-tracker"
+        },
+        {
           "name": "Facebook",
           "link": "https://developers.facebook.com/",
           "description": "Facebook Login, Share on FB, Social Plugins, Analytics and more",
@@ -19120,6 +19435,15 @@
           "slug": "social-slack"
         },
         {
+          "name": "SocialAPI",
+          "link": "https://socialapi.sh/docs",
+          "description": "Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-socialapi"
+        },
+        {
           "name": "SocialCrawl",
           "link": "https://www.socialcrawl.dev/docs",
           "description": "Social and commerce data from 50+ platforms in one JSON schema",
@@ -19136,6 +19460,15 @@
           "https": true,
           "cors": "no",
           "slug": "social-socialswarm"
+        },
+        {
+          "name": "SocialTap",
+          "link": "https://socialtap.dev/docs/",
+          "description": "Public profiles, posts, comments and transcripts from 35 social platforms in one schema",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-socialtap"
         },
         {
           "name": "SwarmMemo",
@@ -19862,6 +20195,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-sport-vision"
+        },
+        {
+          "name": "Sports Data Platform",
+          "link": "https://sportsdataplatform.me/docs",
+          "description": "Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "sports-fitness-sports-data-platform"
         },
         {
           "name": "Sports Jedi",
@@ -22907,6 +23249,15 @@
           "https": true,
           "cors": "yes",
           "slug": "weather-terrace-weather"
+        },
+        {
+          "name": "tides.watch",
+          "link": "https://tides.watch/api/",
+          "description": "Worldwide tide times and heights from official and open sources",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "weather-tides-watch"
         },
         {
           "name": "Tomorrow",
