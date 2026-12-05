@@ -2,7 +2,7 @@
   "meta": {
     "totalAPIs": 2588,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-04T04:01:13.253Z"
+    "lastUpdated": "2026-12-05T11:40:07.740Z"
   },
   "categories": [
     {
@@ -2102,7 +2102,7 @@
         },
         {
           "name": "Checkiday - National Holiday",
-          "link": "https://apilayer.com/marketplace/checkiday-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
           "auth": "apiKey",
           "https": true,
@@ -7244,7 +7244,7 @@
         },
         {
           "name": "Smart Image Enhancement",
-          "link": "https://apilayer.com/marketplace/image_enhancement-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Performs image upscaling by adding detail to images through multiple super-resolution algorithms",
           "auth": "apiKey",
           "https": true,
@@ -8489,7 +8489,7 @@
         },
         {
           "name": "Bank Data",
-          "link": "https://apilayer.com/marketplace/bank_data-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Instant IBAN and SWIFT number validation across the globe",
           "auth": "apiKey",
           "https": true,
@@ -9353,7 +9353,7 @@
         },
         {
           "name": "Tax Data",
-          "link": "https://apilayer.com/marketplace/tax_data-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Instant VAT number and tax validation across the globe",
           "auth": "apiKey",
           "https": true,
@@ -17291,7 +17291,7 @@
         },
         {
           "name": "Image Upload",
-          "link": "https://apilayer.com/marketplace/image_upload-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Image Optimization",
           "auth": "apiKey",
           "https": true,
